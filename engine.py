@@ -30,6 +30,8 @@ def transition(r, action):
     if action != "Confirm simulated order":
         raise ValueError("Unknown action")
     r["status"] = "Order recorded (simulated)"
+    r["summary"] = "Your demo order was recorded. No payment or shipment was initiated."
+    r["rows"] = [[label, r["summary"] if label == "Agent reply" else value] for label, value in r["rows"]]
     r["rows"].append(["Order status", "Awaiting fulfillment · no payment or shipment"])
     r["actions"] = []
     return r
