@@ -4,7 +4,7 @@ Simulate conversational shopping, check a local product catalog and confirm an o
 
 **Interactive case study · Python / FastAPI · Local NLP model · SQLite · Browser UI**
 
-![Actual local API execution — completed workflow](docs/images/workflow.png)
+![Actual Chromium browser screenshot — workflow result](docs/images/browser-workflow.png)
 
 ## Business use case
 
@@ -25,7 +25,9 @@ This repository is an independent, runnable **portfolio demonstration**, not a p
 3. Choose **Confirm simulated order**. The result changes to **Order recorded (simulated)**.
 4. Export the result and inspect the persisted activity history.
 
-![Actual local API execution — confirmed next action](docs/images/confirmed.png)
+![Actual Chromium browser screenshot — confirmed next action](docs/images/browser-confirmed.png)
+
+[View mobile screenshot](docs/images/browser-mobile.png)
 
 ## How it works
 
@@ -90,7 +92,7 @@ Import the [Postman collection](docs/postman_collection.json) to exercise the co
 python -m unittest discover -s tests -v
 ```
 
-The automated suite covers the positive workflow, allowed state transitions, duplicate-action protection, invalid and negative inputs, and domain-specific behavior. The README PNGs are visual reports drawn directly from real FastAPI responses for the bundled synthetic sample, including the confirmed state; they are not browser screenshots or invented UI mockups. Browser screenshot automation is also included below. The local validation environment lacked a working Chromium executable, so browser screenshots are not claimed as locally verified.
+The automated suite covers the positive workflow, allowed state transitions, duplicate-action protection, invalid and negative inputs, and domain-specific behavior. The embedded screenshots were captured from the actual running application using Chromium in GitHub Actions. Both backend tests and browser smoke tests passed in the [verified CI run](https://github.com/HardikPaghdar/ai-whatsapp-commerce-agent/actions/runs/50772682727).
 
 ### Capture real browser screenshots
 
