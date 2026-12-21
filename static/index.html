@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent workspace</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<div class="shell">
+<aside>
+<div class="brand"><div id="brand-icon" class="brand-icon">A</div><div><b id="brand-name">Agent</b><small>Workflow workspace</small></div></div>
+<div class="nav"><span>WORKSPACE</span><a href="#workspace" class="active"><i>◈</i> Run workflow</a><a href="#history"><i>◷</i> Activity history</a><a href="/docs" target="_blank" rel="noopener"><i>↗</i> API documentation</a></div>
+<div class="aside-bottom"><div class="status-dot"></div><div><b>Local simulation</b><small>No external side effects</small></div></div>
+</aside>
+<main id="workspace">
+<header><div class="breadcrumb">Workspace <span>/</span> <b id="breadcrumb"></b></div><div class="pill"><span class="status-dot"></span>Synthetic data</div></header>
+<section class="intro"><div><div id="eyebrow" class="eyebrow"></div><h1 id="title"></h1><p id="description"></p></div><button class="secondary" id="sample">Load sample</button></section>
+<section class="flow" id="flow" aria-label="Workflow stages"></section>
+<div class="workspace-grid">
+<section class="panel input-panel"><div class="panel-head"><div><h2 id="form-title">New request</h2><p id="form-subtitle">Enter sample details to run the agent.</p></div><span class="stamp">INPUT</span></div><form id="form"><div id="fields"></div><button class="primary" type="submit" id="run">Run workflow <span>→</span></button><p id="error" role="alert"></p></form></section>
+<section class="panel result-panel"><div class="panel-head"><div><h2>Workflow result</h2><p>Decision trace and next action</p></div><span class="stamp" id="output-status">READY</span></div><div id="result" aria-live="polite"><div class="empty"><div class="orbits">✦</div><h3>Ready when you are</h3><p>Run the sample to see an explainable result.</p></div></div></section>
+</div>
+<section class="panel history" id="history"><div class="panel-head"><div><h2>Recent activity</h2><p>Local records from completed runs</p></div><button id="refresh" class="secondary">Refresh</button></div><div id="records"></div></section>
+<footer>Demo environment · Fictional data only · <a href="/docs">Interactive API reference</a></footer>
+</main>
+</div>
+<script src="/assets/app.js" defer></script></body></html>

@@ -1,0 +1,54 @@
+{
+  "brand": "Commerce Desk",
+  "icon": "◌",
+  "industry": "RETAIL & ECOMMERCE",
+  "title": "AI WhatsApp Commerce Agent",
+  "accent": "#16734b",
+  "tint": "#e6f5eb",
+  "description": "Simulate conversational shopping, check a local product catalog and confirm an order with an explicit customer action.",
+  "form_title": "Customer conversation",
+  "form_subtitle": "Use a synthetic incoming WhatsApp-style message.",
+  "steps": [
+    [
+      "Understand message",
+      "Classify shopping intent"
+    ],
+    [
+      "Validate stock",
+      "Check local product catalog"
+    ],
+    [
+      "Confirm order",
+      "Record an offline order"
+    ]
+  ],
+  "fields": [
+    {
+      "name": "message",
+      "label": "Incoming customer message",
+      "type": "textarea"
+    },
+    {
+      "name": "product",
+      "label": "Product",
+      "type": "text",
+      "options": [
+        "Bamboo bottle",
+        "Canvas tote",
+        "Desk planter"
+      ]
+    },
+    {
+      "name": "quantity",
+      "label": "Requested quantity",
+      "type": "number",
+      "min": 1,
+      "max": 20
+    }
+  ],
+  "sample": {
+    "message": "I want to buy and order two Bamboo bottles, add them to my cart please.",
+    "product": "Bamboo bottle",
+    "quantity": 2
+  }
+}
